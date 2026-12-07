@@ -6,7 +6,7 @@ technologies:
   - Thermodynamics
   - Property Tables
 featured: True   # change to true to always show this project on your home page
-image: /assets/images/thermodynamics.png
+image: /assets/images/thermodynamics.jpg
 imagealt: Line drawing of an engine
 ---
 
