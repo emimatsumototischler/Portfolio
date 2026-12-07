@@ -10,4 +10,4 @@ featured: True   # change to true to always show this project on your home page
 
 For MAE 2210, Thermodynamics, I analyzed an air conditioning system that was redesigned to use R-1234yf instead of R-134a. 
 
-Access full solution via this link: assets/pdfs/mae2210-portfolio.pdf
+[Access the full worked solution (PDF)]({{ "/assets/pdfs/mae2210-portfolio.pdf" | relative_url }})
