@@ -6,6 +6,8 @@ technologies:
   - Thermodynamics
   - Property Tables
 featured: True   # change to true to always show this project on your home page
+image: /assets/image/thermodynamics.png
+imagealt: Linedrawing of an engine
 ---
 
 For MAE 2210, Thermodynamics, I analyzed an air conditioning system that was redesigned to use R-1234yf instead of R-134a. 
