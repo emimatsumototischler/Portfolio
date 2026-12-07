@@ -1,0 +1,13 @@
+---
+layout: project
+title: R-134a to R-1234yf Thermodynamic Analysis
+description: Thermodynamics class project
+technologies:
+  - Thermodynamics
+  - Property Tables
+featured: True   # change to true to always show this project on your home page
+---
+
+For MAE 2210, Thermodynamics, I analyzed an air conditioning system that was redesigned to use R-1234yf instead of R-134a. 
+
+Access full solution via this link: assets/pdfs/mae2110-portfolio.pdf

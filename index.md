@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+Hi! My name is Emi and I am currently a sophomore at Cornell University in the college of engineering. I am majoring in mechanical engineering, and I am part of the project team Engineers Without Borders along with the Organic Robotics Lab.
