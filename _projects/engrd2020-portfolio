@@ -1,4 +1,4 @@
-----------
+----
 layout: project
 title: Pedestrian Truss Bridge
 description: Hand-analyzed 12 m Warren truss with aluminum compression and titanium tension members (ENGRD 2020)
@@ -8,10 +8,10 @@ technologies:
   - Method of Joints
   - Buckling
   - Unit-Load Method
-featured: false
+featured: True
 image: /assets/images/truss-01-initial-design.png
 imagealt: Hand-drawn Warren truss with six panels, 12 m span and 2 m height
-----------
+---
 Executive Summary and Design Objectives
 
 [TODO: 2 to 3 sentences on the final design and result.] The goal was a lightweight pedestrian truss for a 12 m gorge crossing that carries a 30 kN load with a factor of safety of at least 2.0 and no more than 25 mm of deflection.
