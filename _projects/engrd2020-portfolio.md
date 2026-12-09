@@ -47,9 +47,9 @@ Next I applied a method of joints analysis to each pin to find the real internal
 
 ## Material and Cross-Section Selection
 
-![Cross-section shape analysis]({{ '/assets/images/truss-06-cross-section-shape.png' | relative_url }})
+To choose which cross section to use for members in compression, I compared basic shapes of a circle, a square, and rectangles of varying widths. I denoted the ratio between the base and height as r, so that I can put each moment of inertia in tems of its area so that I can copmpare across shapes, and extracted a ratio "k". Since moment of inertia is a quantity that you want to maximize to increase Pcr in the buckling equation, I chose the shape that minimzed k, which was the square. Though buckling only applies to members in compression, I applied the same cross-section for members in tension as well.
 
-*To choose which cross section to use for members in compression, I compared basic shapes of a circle, a square, and rectangles of varying widths. I denoted the ratio between the base and height as r, so that I can put each moment of inertia in tems of its area so that I can copmpare across shapes, and extracted a ratio "k". Since moment of inertia is a quantity that you want to maximize to increase Pcr in the buckling equation, I chose the shape that minimzed k, which was the square. Though buckling only applies to members in compression, I applied the same cross-section for members in tension as well.*
+![Cross-section shape analysis]({{ '/assets/images/truss-06-cross-section-shape.png' | relative_url }})
 
 ![Compression material selection]({{ '/assets/images/truss-07-material-compression.png' | relative_url }})
 
@@ -70,12 +70,17 @@ For the unit-load analysis, I applied a 1kN load at the midspan, pin D. I chose 
 Since deflection is the sum of F*f*L / E*A across each member, I created a spreadsheet to complete this calculation. 
 
 ![Tension deflection]({{ '/assets/images/tension-deflection.png' | relative_url }})
+
 ![Compression deflection]({{ '/assets/images/compression-deflection.png' | relative_url }})
+
 ![Total deflection]({{ '/assets/images/total-deflection.png' | relative_url }})
 
 ## Self-Weight 
 To account for self weight, instead of the defletction being under 25mm, I made it under 23.5mm. I chose this value by calculating what percent of the total load the self weight occupied, and rounding up for that corresponding deflection to be conservative. 
 ![Self-weight]({{ '/assets/images/truss-11-self-weight.png' | relative_url }})
+
+To calculate self weight, I set up another spreadsheet to multiply by the equation rho * A * L * g for each member. 
+![Self-weight-calculations]({{ '/assets/images/self-weight-calculations.png' | relative_url }})
 
 
 ## Design Verification
